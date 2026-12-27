@@ -1,0 +1,9 @@
+﻿fastapi
+uvicorn
+fastmcp
+pydantic
+httpx
+python-dotenv
+streamlit
+google-genai
+pytest
