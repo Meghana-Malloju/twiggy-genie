@@ -332,23 +332,36 @@ st.markdown(
 st.markdown(
     """
     <style>
-      button[kind="secondary"], button[kind="primary"],
-      [data-testid^="stBaseButton"], [data-testid^="stBaseButton"] * {
-        color: #F6F3EC !important;
-      }
-      [data-testid^="stBaseButton"] {
-        background-color: #18181B !important;
+      button[kind="secondary"]:not(:disabled),
+      button[kind="primary"]:not(:disabled),
+      [data-testid^="stBaseButton"]:not(:disabled),
+      [data-testid^="stBaseButton"]:not(:disabled) > div,
+      [data-testid^="stBaseButton"]:not(:disabled) p,
+      [data-testid^="stBaseButton"]:not(:disabled) span {
+        background-color: #FCFBF8 !important;
+        color: #18181B !important;
         border: 1px solid #18181B !important;
+        -webkit-text-fill-color: #18181B !important;
+      }
+      button[kind="secondary"]:not(:disabled):hover,
+      button[kind="primary"]:not(:disabled):hover,
+      [data-testid^="stBaseButton"]:not(:disabled):hover {
+        background-color: #18181B !important;
+        color: #FCFBF8 !important;
+        -webkit-text-fill-color: #FCFBF8 !important;
+      }
+      button[kind="secondary"]:not(:disabled):hover *,
+      button[kind="primary"]:not(:disabled):hover *,
+      [data-testid^="stBaseButton"]:not(:disabled):hover * {
+        color: #FCFBF8 !important;
+        -webkit-text-fill-color: #FCFBF8 !important;
       }
       [data-testid^="stBaseButton"]:disabled,
       [data-testid^="stBaseButton"][disabled] {
-        background-color: #D8D2C5 !important;
-        border-color: #C8C0B0 !important;
-        opacity: 0.85 !important;
-      }
-      [data-testid^="stBaseButton"]:disabled *,
-      [data-testid^="stBaseButton"][disabled] * {
+        background-color: #E5E0D5 !important;
+        border: 1px solid #D2CBB9 !important;
         color: #6B665E !important;
+        -webkit-text-fill-color: #6B665E !important;
       }
     </style>
     """,
