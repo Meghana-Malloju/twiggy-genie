@@ -307,24 +307,23 @@ with tab_trace:
         with st.expander(f"{entry['tool']} — {json.dumps(entry['args'])}", expanded=False):
             st.json(entry["result"])
 
-<style>
-  .stApp, .stApp p, .stApp label, .stApp span, .stApp div,
-  [data-testid="stMetricLabel"], [data-testid="stMetricValue"],
-  [data-testid="stMarkdownContainer"], .stTabs [data-baseweb="tab"] {
-    color: #18181B !important;
-  }
-  .editorial-hero, .editorial-hero * {
-    color: #F6F3EC !important;
-  }
-  .editorial-kicker {
-    color: #C8A97E !important;
-  }
-  .stCode, .stCode * {
-    color: #F6F3EC !important;
-  }
-  .stButton > button {
-    background-color: #18181B !important;
-    color: #F6F3EC !important;
-    border: 1px solid #18181B !important;
-  }
-</style>
+st.markdown(
+    """
+    <style>
+      .stApp, .stApp p, .stApp label, .stApp span, .stApp div,
+      [data-testid="stMetricLabel"], [data-testid="stMetricValue"],
+      [data-testid="stMarkdownContainer"], .stTabs [data-baseweb="tab"] {
+        color: #18181B !important;
+      }
+      .editorial-hero, .editorial-hero * { color: #F6F3EC !important; }
+      .editorial-kicker { color: #C8A97E !important; }
+      .stCode, .stCode * { color: #F6F3EC !important; }
+      .stButton > button {
+        background-color: #18181B !important;
+        color: #F6F3EC !important;
+        border: 1px solid #18181B !important;
+      }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
