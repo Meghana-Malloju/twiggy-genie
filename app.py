@@ -327,3 +327,30 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
+
+# --- BUTTON_CONTRAST_FIX ---
+st.markdown(
+    """
+    <style>
+      button[kind="secondary"], button[kind="primary"],
+      [data-testid^="stBaseButton"], [data-testid^="stBaseButton"] * {
+        color: #F6F3EC !important;
+      }
+      [data-testid^="stBaseButton"] {
+        background-color: #18181B !important;
+        border: 1px solid #18181B !important;
+      }
+      [data-testid^="stBaseButton"]:disabled,
+      [data-testid^="stBaseButton"][disabled] {
+        background-color: #D8D2C5 !important;
+        border-color: #C8C0B0 !important;
+        opacity: 0.85 !important;
+      }
+      [data-testid^="stBaseButton"]:disabled *,
+      [data-testid^="stBaseButton"][disabled] * {
+        color: #6B665E !important;
+      }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
