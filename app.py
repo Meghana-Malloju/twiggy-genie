@@ -332,34 +332,45 @@ st.markdown(
 st.markdown(
     """
     <style>
-      button[kind="secondary"]:not(:disabled),
-      button[kind="primary"]:not(:disabled),
-      [data-testid^="stBaseButton"]:not(:disabled),
+      [data-testid^="stBaseButton"]:not(:disabled) {
+        background-color: #FCFBF8 !important;
+        border: 1px solid #18181B !important;
+        color: #18181B !important;
+      }
+      [data-testid^="stBaseButton"]:not(:disabled) *,
       [data-testid^="stBaseButton"]:not(:disabled) > div,
       [data-testid^="stBaseButton"]:not(:disabled) p,
       [data-testid^="stBaseButton"]:not(:disabled) span {
-        background-color: #FCFBF8 !important;
+        background: transparent !important;
+        border: none !important;
         color: #18181B !important;
-        border: 1px solid #18181B !important;
         -webkit-text-fill-color: #18181B !important;
       }
-      button[kind="secondary"]:not(:disabled):hover,
-      button[kind="primary"]:not(:disabled):hover,
       [data-testid^="stBaseButton"]:not(:disabled):hover {
         background-color: #18181B !important;
+        border: 1px solid #18181B !important;
+        color: #FCFBF8 !important;
+      }
+      [data-testid^="stBaseButton"]:not(:disabled):hover *,
+      [data-testid^="stBaseButton"]:not(:disabled):hover > div,
+      [data-testid^="stBaseButton"]:not(:disabled):hover p,
+      [data-testid^="stBaseButton"]:not(:disabled):hover span {
+        background: transparent !important;
+        border: none !important;
         color: #FCFBF8 !important;
         -webkit-text-fill-color: #FCFBF8 !important;
       }
-      button[kind="secondary"]:not(:disabled):hover *,
-      button[kind="primary"]:not(:disabled):hover *,
-      [data-testid^="stBaseButton"]:not(:disabled):hover * {
-        color: #FCFBF8 !important;
-        -webkit-text-fill-color: #FCFBF8 !important;
-      }
-      [data-testid^="stBaseButton"]:disabled,
-      [data-testid^="stBaseButton"][disabled] {
+      [data-testid^="stBaseButton"]:disabled {
         background-color: #E5E0D5 !important;
         border: 1px solid #D2CBB9 !important;
+        color: #6B665E !important;
+      }
+      [data-testid^="stBaseButton"]:disabled *,
+      [data-testid^="stBaseButton"]:disabled > div,
+      [data-testid^="stBaseButton"]:disabled p,
+      [data-testid^="stBaseButton"]:disabled span {
+        background: transparent !important;
+        border: none !important;
         color: #6B665E !important;
         -webkit-text-fill-color: #6B665E !important;
       }
