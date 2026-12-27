@@ -374,6 +374,24 @@ st.markdown(
         color: #6B665E !important;
         -webkit-text-fill-color: #6B665E !important;
       }
+      .editorial-hero, .editorial-hero *,
+      .editorial-hero h1, .editorial-hero p, .editorial-hero div {
+        color: #F6F3EC !important;
+        -webkit-text-fill-color: #F6F3EC !important;
+      }
+      .editorial-hero .editorial-kicker {
+        color: #C8A97E !important;
+        -webkit-text-fill-color: #C8A97E !important;
+      }
+      [data-testid="stAlert"], [data-testid="stAlert"] *,
+      [data-testid="stAlert"] p, [data-testid="stAlert"] code {
+        color: #18181B !important;
+        -webkit-text-fill-color: #18181B !important;
+      }
+      [data-testid="stAlert"] {
+        background-color: #EFECE4 !important;
+        border: 1px solid #C8C0B0 !important;
+      }
     </style>
     """,
     unsafe_allow_html=True,
