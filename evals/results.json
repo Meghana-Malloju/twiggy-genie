@@ -1,0 +1,8 @@
+{
+  "intents_evaluated": 30,
+  "task_success_rate": 1.0,
+  "constraint_violations": 0,
+  "avg_tool_calls": 5.0,
+  "avg_latency_ms": 91.0,
+  "est_cost_usd_deterministic_baseline": 0.0
+}
