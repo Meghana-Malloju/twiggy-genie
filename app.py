@@ -383,13 +383,15 @@ st.markdown(
         color: #C8A97E !important;
         -webkit-text-fill-color: #C8A97E !important;
       }
-      [data-testid="stAlert"], [data-testid="stAlert"] *,
-      [data-testid="stAlert"] p, [data-testid="stAlert"] code {
+      [data-testid="stAlert"],
+      [data-testid="stAlert"] > div,
+      [data-testid="stAlert"] [data-testid="stMarkdownContainer"],
+      [data-testid="stAlert"] [data-testid="stMarkdownContainer"] * {
+        background-color: #EFECE4 !important;
         color: #18181B !important;
         -webkit-text-fill-color: #18181B !important;
       }
       [data-testid="stAlert"] {
-        background-color: #EFECE4 !important;
         border: 1px solid #C8C0B0 !important;
       }
     </style>
