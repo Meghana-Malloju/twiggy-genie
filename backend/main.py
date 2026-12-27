@@ -22,9 +22,10 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-app.include_router(api_router)
-app.mount("", mcp_app)
 
 @app.get("/health")
 def health():
     return {"status": "ok"}
+
+app.include_router(api_router)
+app.mount("", mcp_app)
